@@ -18,7 +18,7 @@ cd aula_model
 python -m venv .venv
 ```
 
-Ative o ambiente virtual: `.venv\\Scripts\\activate` no Windows ou `source .venv/bin/activate` no Linux e no macOS. Em seguida:
+Ative o ambiente virtual: `.venv\Scripts\activate` no Windows ou `source .venv/bin/activate` no Linux e no macOS. Em seguida:
 
 ```bash
 pip install "django==5.0.4"
